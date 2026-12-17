@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://narrowroadnavigation.in.net/sitemap.xml
+Sitemap: https://www.narrowroadnavigation.in.net/sitemap.xml
